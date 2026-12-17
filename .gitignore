@@ -1,0 +1,14 @@
+# Xcode のビルド結果
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# 配布用に作るファイル（GitHub の Releases に載せる）
+dist/
+
+# 音の試聴用に書き出した WAV（Tools の中で作り直せる）
+Tools/sounds/
+
+# macOS
+.DS_Store
