@@ -68,3 +68,7 @@ xcodebuild -project Yukimachi.xcodeproj -scheme Yukimachi -configuration Release
 ## ライセンス
 
 [MIT License](LICENSE)
+
+---
+
+<p align="center"><sub>POWERED BY CLAUDE CODE</sub></p>
